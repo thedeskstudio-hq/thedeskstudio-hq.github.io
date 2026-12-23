@@ -1,0 +1,26 @@
+{
+ "checked_at": "2026-12-23T22:54+05:30",
+ "todays_short": "live",
+ "public_id": "CVLPQnyu8Rg",
+ "enhanced": "not_recorded",
+ "next_topics": {
+  "2026-12-24": "spot a fake money offer",
+  "2026-12-25": "plan a festival budget",
+  "2026-12-26": "credit card bill explained by AI",
+  "2026-12-27": "electricity bill explained by AI",
+  "2026-12-28": "year-end review of where your salary went",
+  "2026-12-29": "find subscriptions you forgot to cancel",
+  "2026-12-30": "New Year party budget split with friends",
+  "2026-12-31": "monthly savings goal plan for 2027",
+  "2027-01-01": "new year money checklist for the month",
+  "2027-01-02": "tax proof documents checklist for your office",
+  "2027-01-03": "plan school fees month by month"
+ },
+ "tools": {
+  "Sarvam voice": "ok",
+  "Gemini script": "warn",
+  "YouTube": "ok",
+  "Hook picture tool": "off",
+  "Daily enhancer": "ok"
+ }
+}
