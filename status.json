@@ -1,8 +1,8 @@
 {
- "checked_at": "2026-12-25T17:00+05:30",
- "todays_short": "not_due_yet",
- "public_id": null,
- "enhanced": "not_made_yet",
+ "checked_at": "2026-12-25T19:00+05:30",
+ "todays_short": "live",
+ "public_id": "FinBhF8TCvY",
+ "enhanced": "yes",
  "next_topics": {
   "2026-12-26": "credit card bill explained by AI",
   "2026-12-27": "electricity bill explained by AI",
@@ -16,7 +16,7 @@
  },
  "tools": {
   "Sarvam voice": "ok",
-  "Gemini script": "warn",
+  "Gemini script": "ok",
   "YouTube": "ok",
   "Hook picture tool": "off",
   "Daily enhancer": "ok"
