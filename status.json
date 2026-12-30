@@ -1,17 +1,29 @@
 {
- "checked_at": "2026-12-30T19:56+05:30",
+ "checked_at": "2026-12-30T20:24+05:30",
  "todays_short": "live",
  "public_id": "uS6vIvcTWdY",
  "enhanced": "yes",
  "next_topics": {
-  "2026-12-31": "monthly savings goal plan for 2027",
-  "2027-01-01": "new year money checklist for the month",
-  "2027-01-02": "tax proof documents checklist for your office",
-  "2027-01-03": "plan school fees month by month"
+  "2026-12-31": "What a mutual fund is, in simple words | search: mutual fund kya hai",
+  "2027-01-02": "How a SIP works, explained with a made-up example | search: sip kya hai",
+  "2027-01-04": "Use ChatGPT as a SIP calculator | search: sip calculator",
+  "2027-01-06": "What NAV means in simple words | search: nav kya hota hai",
+  "2027-01-08": "Make your tax proof checklist for office | search: investment proof submission",
+  "2027-01-10": "Compare old vs new tax regime with your own numbers | search: old vs new tax regime",
+  "2027-01-12": "Understand your Form 16 line by line | search: form 16 kaise samjhe",
+  "2027-01-14": "Collect rent receipts and HRA proof | search: hra exemption kaise claim kare",
+  "2027-01-16": "Credit card bill: minimum due vs total due | search: credit card minimum due",
+  "2027-01-18": "Calculate any loan EMI with ChatGPT | search: emi kaise calculate kare",
+  "2027-01-20": "Find the real cost of a no-cost EMI | search: no cost emi kya hai",
+  "2027-01-22": "Plan to clear credit card dues month by month | search: credit card bill kaise bhare",
+  "2027-01-24": "Work out your in-hand salary from CTC | search: ctc vs in hand salary",
+  "2027-01-26": "Read every line of your salary slip | search: salary slip kaise samjhe",
+  "2027-01-28": "Split your monthly salary into a simple budget | search: salary budget kaise banaye",
+  "2027-01-30": "Check that PF and other deductions on your slip add up | search: pf deduction from salary"
  },
  "tools": {
   "Sarvam voice": "ok",
-  "Gemini script": "ok",
+  "Gemini script": "warn",
   "YouTube": "ok",
   "Hook picture tool": "off",
   "Daily enhancer": "ok"
