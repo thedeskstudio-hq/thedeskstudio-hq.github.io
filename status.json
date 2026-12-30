@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T19:07+05:30",
+ "checked_at": "2026-12-30T19:56+05:30",
  "todays_short": "live",
  "public_id": "uS6vIvcTWdY",
  "enhanced": "yes",
@@ -11,7 +11,7 @@
  },
  "tools": {
   "Sarvam voice": "ok",
-  "Gemini script": "warn",
+  "Gemini script": "ok",
   "YouTube": "ok",
   "Hook picture tool": "off",
   "Daily enhancer": "ok"
