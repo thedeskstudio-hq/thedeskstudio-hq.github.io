@@ -1,8 +1,8 @@
 {
- "checked_at": "2026-12-31T17:07+05:30",
- "todays_short": "not_due_yet",
- "public_id": null,
- "enhanced": "not_made_yet",
+ "checked_at": "2026-12-31T19:08+05:30",
+ "todays_short": "live",
+ "public_id": "v5pnxUwQlCw",
+ "enhanced": "yes",
  "next_topics": {
   "2027-01-02": "How a SIP works, explained with a made-up example | search: sip kya hai",
   "2027-01-04": "Use ChatGPT as a SIP calculator | search: sip calculator",
@@ -20,7 +20,7 @@
   "2027-01-28": "Split your monthly salary into a simple budget | search: salary budget kaise banaye",
   "2027-01-30": "Check that PF and other deductions on your slip add up | search: pf deduction from salary"
  },
- "learning": "Testing how the first line is worded: a question (0 made) against a blunt statement (0 made). Needs at least 4 of each before a verdict.",
+ "learning": "Testing how the first line is worded: a question (1 made) against a blunt statement (0 made). Needs at least 4 of each before a verdict.",
  "tools": {
   "Sarvam voice": "ok",
   "Gemini script": "warn",
