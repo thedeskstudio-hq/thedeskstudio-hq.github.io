@@ -1,8 +1,8 @@
 {
- "checked_at": "2026-12-31T19:57+05:30",
- "todays_short": "live",
- "public_id": "v5pnxUwQlCw",
- "enhanced": "yes",
+ "checked_at": "2027-01-01T17:05+05:30",
+ "todays_short": "off_day",
+ "public_id": null,
+ "enhanced": "off_day",
  "next_topics": {
   "2027-01-02": "How a SIP works, explained with a made-up example | search: sip kya hai",
   "2027-01-04": "Use ChatGPT as a SIP calculator | search: sip calculator",
