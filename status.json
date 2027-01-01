@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T17:05+05:30",
+ "checked_at": "2027-01-01T19:07+05:30",
  "todays_short": "off_day",
  "public_id": null,
  "enhanced": "off_day",
@@ -23,7 +23,7 @@
  "learning": "Testing how the first line is worded: a question (1 made) against a blunt statement (0 made). Needs at least 4 of each before a verdict.",
  "tools": {
   "Sarvam voice": "ok",
-  "Gemini script": "ok",
+  "Gemini script": "warn",
   "YouTube": "ok",
   "Hook picture tool": "off",
   "Daily enhancer": "ok"
