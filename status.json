@@ -1,8 +1,8 @@
 {
- "checked_at": "2027-01-02T16:52+05:30",
- "todays_short": "not_due_yet",
+ "checked_at": "2027-01-02T18:56+05:30",
+ "todays_short": "scheduled",
  "public_id": null,
- "enhanced": "not_made_yet",
+ "enhanced": "yes",
  "next_topics": {
   "2027-01-04": "Use ChatGPT as a SIP calculator | search: sip calculator",
   "2027-01-06": "What NAV means in simple words | search: nav kya hota hai",
@@ -19,10 +19,10 @@
   "2027-01-28": "Split your monthly salary into a simple budget | search: salary budget kaise banaye",
   "2027-01-30": "Check that PF and other deductions on your slip add up | search: pf deduction from salary"
  },
- "learning": "Testing how the first line is worded: a question (1 made) against a blunt statement (0 made). Needs at least 4 of each before a verdict.",
+ "learning": "Testing how the first line is worded: a question (1 made) against a blunt statement (1 made). Needs at least 4 of each before a verdict.",
  "tools": {
   "Sarvam voice": "ok",
-  "Gemini script": "warn",
+  "Gemini script": "fail",
   "YouTube": "ok",
   "Hook picture tool": "off",
   "Daily enhancer": "ok"
