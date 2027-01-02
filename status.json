@@ -1,7 +1,7 @@
 {
- "checked_at": "2027-01-02T18:56+05:30",
- "todays_short": "scheduled",
- "public_id": null,
+ "checked_at": "2027-01-02T19:43+05:30",
+ "todays_short": "live",
+ "public_id": "nWlfh4A9Ql0",
  "enhanced": "yes",
  "next_topics": {
   "2027-01-04": "Use ChatGPT as a SIP calculator | search: sip calculator",
@@ -22,7 +22,7 @@
  "learning": "Testing how the first line is worded: a question (1 made) against a blunt statement (1 made). Needs at least 4 of each before a verdict.",
  "tools": {
   "Sarvam voice": "ok",
-  "Gemini script": "fail",
+  "Gemini script": "warn",
   "YouTube": "ok",
   "Hook picture tool": "off",
   "Daily enhancer": "ok"
